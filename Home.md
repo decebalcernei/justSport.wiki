@@ -10,3 +10,5 @@ Project Idea:
 Sprint Goal: Un utente può registrarsi, inserire annunci, visualizzarli e parteciparvi.
 
 Definition of Done: Codice funzionante, testato e commentato.
+
+Organizzazione Repository: Branch Main (produzione), Branch Sviluppo dal quale si divide un branch per ogni feature. Una volta testato il Branch Sviluppo verrà unito al Main.
