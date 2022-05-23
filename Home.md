@@ -8,7 +8,8 @@ Project Idea:
 > Trovare compagni di Sport
 
 Links:
-* Apiary -> annuncidemo.docs.apiary.io
+* Apiary (annunci) -> https://annuncidemo.docs.apiary.io/
+* Apiary (utenti) -> https://utente.docs.apiary.io/
 
 Organizzazione Repository: Branch Main (produzione), Branch Sviluppo dal quale si divide un branch per ogni feature. Una volta testato il Branch Sviluppo verrà unito al Main.
 
